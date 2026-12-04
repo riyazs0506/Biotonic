@@ -15,8 +15,6 @@ export const demo = {
   site: {
     legalName: 'Biotonic Chemicals Private Limited',
     email: 'sales@biotonic.in',
-    phone: '+91 98765 43210',
-    whatsapp: '919876543210',
     address: ['No. 14, Industrial Estate', 'Tiruppur 641604, Tamil Nadu, India'],
     businessHours: 'Monday to Saturday, 9:30 am – 6:30 pm IST',
   },

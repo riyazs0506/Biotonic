@@ -1,7 +1,7 @@
 import { expect, hydrated, test } from './fixtures';
 
 const pages = [
-  { path: '/', h1: /Chemistry You Can Trust/ },
+  { path: '/', h1: /Genuine Chemicals\. Expert Advice\./ },
   { path: '/products', h1: /Chemical products/ },
   { path: '/products/waterproofing-coating', h1: /Waterproofing Coating/ },
   { path: '/about', h1: /A chemical partner built on a legacy/ },
@@ -94,7 +94,7 @@ test.describe('navigation', () => {
     await page.goto('/');
     await hydrated(page);
     await page
-      .getByRole('region', { name: /Chemistry You Can/ })
+      .getByRole('region', { name: /Genuine Chemicals/ })
       .getByRole('link', { name: 'Explore products' })
       .click();
     await expect(page).toHaveURL('/products');
@@ -169,10 +169,10 @@ test.describe('product catalogue', () => {
   });
 
   test('category links from the homepage pre-filter the catalogue', async ({ page }) => {
-    await page.goto('/products?category=glycols');
+    await page.goto('/products?category=industrial-chemicals');
     await hydrated(page);
     await expect(page.getByRole('article')).toHaveCount(2);
-    await expect(page.getByRole('radio', { name: /Glycols/ })).toBeChecked();
+    await expect(page.getByRole('radio', { name: /Industrial Chemicals/ })).toBeChecked();
   });
 
   test('product page links to a prefilled quotation request', async ({ page }) => {
@@ -263,7 +263,8 @@ test.describe('phone layout', () => {
 test.describe('hero molecule viewer', () => {
   const caption = (page: import('@playwright/test').Page) =>
     page.getByText('Chemistry at work').locator('..');
-  const viewer = (page: import('@playwright/test').Page) => page.locator('section figure');
+  const viewer = (page: import('@playwright/test').Page) =>
+    page.getByRole('region', { name: /Genuine Chemicals/ }).locator('figure');
 
   /** A fingerprint of what the molecule canvas currently shows (0 = blank). */
   const pixels = (page: import('@playwright/test').Page) =>
@@ -294,11 +295,11 @@ test.describe('hero molecule viewer', () => {
     await expect(caption(page)).toContainText('Acetic acid');
     await expect(viewer(page)).toContainText('60.05 g/mol');
     const chips = page.getByRole('group', { name: /chemistry of a market/ });
-    await chips.getByRole('button', { name: 'Construction' }).click();
+    await chips.getByRole('button', { name: 'Construction Chemicals' }).click();
     await expect(caption(page)).toContainText('Methyltrimethoxysilane');
     await expect(viewer(page)).toContainText('136.22 g/mol');
     await expect(viewer(page)).toContainText('20 atoms · 19 bonds');
-    await chips.getByRole('button', { name: 'Industrial' }).click();
+    await chips.getByRole('button', { name: 'Industrial Chemicals' }).click();
     await expect(caption(page)).toContainText('Ethylene glycol');
     await expect.poll(() => pixels(page)).toBeGreaterThan(0);
   });
@@ -317,7 +318,7 @@ test.describe('hero molecule viewer', () => {
     );
     await page
       .getByRole('group', { name: /chemistry of a market/ })
-      .getByRole('button', { name: 'Industrial' })
+      .getByRole('button', { name: 'Industrial Chemicals' })
       .click();
     await expect(tourTimer(page)).toHaveCount(0);
   });

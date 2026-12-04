@@ -4,9 +4,6 @@ import { MoleculeView } from './MoleculeView';
 import { moleculeFor } from './molecules';
 import styles from './HeroVisual.module.css';
 
-/** "Textile processing" → "Textile": short labels for the market chips. */
-const shortName = (name: string) => name.split(' ')[0] ?? name;
-
 /**
  * Hero visual: the molecule viewer plus one chip per market. Until the visitor picks a market,
  * it tours them on its own; the progress bar's CSS animation is the timer, so the tour pauses
@@ -72,7 +69,7 @@ export function HeroVisual() {
               aria-pressed={active}
               onClick={() => choose(industry.slug)}
             >
-              {shortName(industry.name)}
+              {industry.name}
               {active && touring && (
                 <span
                   key={market}

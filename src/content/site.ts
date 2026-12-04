@@ -29,13 +29,13 @@ export interface SiteContent {
 
 export const site: SiteContent = {
   brandName: 'Biotonic',
-  tagline: 'Chemistry you can trust, at first glance.',
+  tagline: 'Genuine chemicals. Expert advice.',
   summary:
     'Biotonic is a B2B chemical distribution company serving textile, construction and industrial businesses across the Tiruppur, Erode and Coimbatore belt.',
   legalName: pending('Registered legal company name', demo.site.legalName),
   email: pending('Public sales / enquiry email address', demo.site.email),
-  phone: pending('Business telephone number', demo.site.phone),
-  whatsapp: pending('WhatsApp business number (international format)', demo.site.whatsapp),
+  phone: '+91 95436 25664',
+  whatsapp: '919543625664',
   address: pending('Registered business address', demo.site.address),
   established: '2024',
   supplyRegions: 'Tiruppur, Erode and Coimbatore — expanding across Tamil Nadu and South India',

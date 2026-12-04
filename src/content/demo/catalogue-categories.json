@@ -12,9 +12,15 @@
     "sample": true
   },
   {
-    "slug": "glycols",
-    "name": "Glycols & Industrial Chemicals",
-    "description": "Glycols and performance chemicals for manufacturers, supplied as genuine principal products.",
+    "slug": "industrial-chemicals",
+    "name": "Industrial Chemicals",
+    "description": "Glycols and performance chemicals for manufacturing, rubber processing and construction uses, supplied as genuine principal products.",
+    "sample": true
+  },
+  {
+    "slug": "road-technology",
+    "name": "Road Technology",
+    "description": "Chemicals for longer-lasting roads: bitumen additives and soil stabilisers for road contractors and highway projects.",
     "sample": true
   }
 ]

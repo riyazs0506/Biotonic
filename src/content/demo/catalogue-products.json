@@ -120,7 +120,7 @@
   {
     "slug": "monoethylene-glycol",
     "name": "Monoethylene Glycol (MEG)",
-    "category": "glycols",
+    "category": "industrial-chemicals",
     "principal": "India Glycols",
     "summary": "Monoethylene glycol for polyester, coolants and industrial processes.",
     "description": [
@@ -150,7 +150,7 @@
   {
     "slug": "diethylene-glycol",
     "name": "Diethylene Glycol (DEG)",
-    "category": "glycols",
+    "category": "industrial-chemicals",
     "principal": "India Glycols",
     "summary": "Diethylene glycol for resins, plasticisers and industrial applications.",
     "description": [
@@ -173,6 +173,56 @@
       }
     ],
     "packaging": ["230 kg drums", "Bulk on request"],
+    "documents": [],
+    "featured": false,
+    "sample": true
+  },
+  {
+    "slug": "asphalt-anti-stripping-additive",
+    "name": "Asphalt Anti-Stripping Additive",
+    "category": "road-technology",
+    "summary": "Bitumen additive that helps the binder hold on to aggregate, so asphalt roads resist water damage and last longer.",
+    "description": [
+      "An anti-stripping additive mixed into bitumen to improve adhesion between the binder and the aggregate, reducing stripping and potholes caused by water.",
+      "Supplied with dosage and mixing guidance for hot-mix and warm-mix plants."
+    ],
+    "applications": ["Hot-mix asphalt", "Warm-mix asphalt", "Road resurfacing"],
+    "specifications": [
+      {
+        "label": "Form",
+        "value": "Liquid additive"
+      },
+      {
+        "label": "Dosage",
+        "value": "As per mix design"
+      }
+    ],
+    "packaging": ["20 kg cans", "200 kg drums"],
+    "documents": [],
+    "featured": false,
+    "sample": true
+  },
+  {
+    "slug": "soil-stabiliser",
+    "name": "Soil Stabiliser",
+    "category": "road-technology",
+    "summary": "Chemical soil stabiliser for stronger, water-resistant road sub-bases and shoulders.",
+    "description": [
+      "A liquid soil stabiliser that strengthens the sub-base and reduces water ingress, for rural roads, highways and hard standings.",
+      "Supplied with application guidance for site teams."
+    ],
+    "applications": ["Road sub-base", "Shoulders", "Rural roads"],
+    "specifications": [
+      {
+        "label": "Form",
+        "value": "Liquid concentrate"
+      },
+      {
+        "label": "Application",
+        "value": "Mixed with water on site"
+      }
+    ],
+    "packaging": ["30 kg carboys", "210 kg drums"],
     "documents": [],
     "featured": false,
     "sample": true

@@ -46,8 +46,8 @@ Edit `src/content/catalogue/categories.json` and `products.json` (empty until th
 
 - `slug`: lowercase-with-hyphens; becomes the URL `/products/<slug>`. Don't change it after launch (it breaks links/SEO).
 - Up to 3 products with `"featured": true` appear on the homepage.
-- **Hero market chips:** one chip per market in `src/content/industries.ts`, labelled with the
-  first word of its `name` ("Textile processing" → "Textile"). Each market's molecule is set in
+- **Hero market chips:** one chip per market in `src/content/industries.ts`, labelled with its
+  full `name` (e.g. "Textile Chemicals"). Each market's molecule is set in
   `src/components/hero/molecules.ts`.
 - **Pre-filled quote links** (`/request-a-quote?product=…&market=…`) use each market's
   `productSlugs`, `needs` and `buyerPhrase` to write the requirement, e.g. "I'm buying for a

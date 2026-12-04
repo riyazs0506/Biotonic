@@ -10,12 +10,12 @@ Every result below comes from a command that was actually executed; re-run with 
 | Strict TypeScript                                                                             | `npm run typecheck`                               | ✅ 0 errors                                            |
 | ESLint (typescript-eslint strict, react-hooks, jsx-a11y strict, no `dangerouslySetInnerHTML`) | `npm run lint`                                    | ✅ 0 problems                                          |
 | Formatting                                                                                    | `npm run format:check`                            | ✅                                                     |
-| Unit / component / API tests                                                                  | `npm test`                                        | ✅ 114 / 114                                           |
+| Unit / component / API tests                                                                  | `npm test`                                        | ✅ 116 / 116                                           |
 | End-to-end (desktop 1440×900 + Pixel 7) incl. axe                                             | `npm run test:e2e`                                | ✅ 105 passed, 3 skipped (device-specific)             |
-| Production build + prerender                                                                  | `npm run build`                                   | ✅ 18 pages, sitemap 17 URLs                           |
+| Production build + prerender                                                                  | `npm run build`                                   | ✅ 20 pages, sitemap 19 URLs                           |
 | Release-mode render (no placeholders public)                                                  | `npm run check:release-render`                    | ✅ 11 pages, samples and unconfirmed pages unpublished |
 | Release content gate                                                                          | `VITE_CONTENT_MODE=release npm run content:check` | ⛔ fails as designed — 14 launch-blocking client items |
-| Internal links & assets                                                                       | `npm run check:links`                             | ✅ 451 links across 18 pages                           |
+| Internal links & assets                                                                       | `npm run check:links`                             | ✅ 574 links across 20 pages                           |
 | Secret scan                                                                                   | `npm run scan:secrets`                            | ✅ none found                                          |
 | Dependency audit                                                                              | `npm audit`                                       | ✅ 0 vulnerabilities                                   |
 
@@ -29,6 +29,7 @@ Every result below comes from a command that was actually executed; re-run with 
 - **Server/API:** recipient cannot be overridden; header injection neutralised; honeypot; timing; stale tokens; Origin check; content type; body size; per-IP rate limit with `Retry-After`; 503 when mail is unconfigured or the provider fails (no personal data logged); idempotency; security headers; HTTPS redirect uses configured origin (not Host); path traversal; immutable asset caching; production config guards.
 - **SEO:** sitemap contents, draft robots, JSON-LD validity and types, no prices/ratings/reviews, Product schema never for samples.
 - **Hero:** CTAs reach the quote form and catalogue; market chips switch the molecule; the viewer tours the markets until a pick (never under reduced motion); pre-filled quote links fill the form; the molecule viewer is the only visual (no 3D engine or images downloaded), re-forms into the chosen market's molecule with live readouts (molar mass, atoms/bonds), and under reduced motion paints a still frame that can still be turned by dragging; ring animation off under reduced motion. Molecule data is checked for formula, valence, bond lengths, connectivity and atom clashes.
+- **Client wording:** no "can trust", "trusted channel" or "Automobile" on any page; the family business is "Sri TMR and Co"; phone and WhatsApp link use +91 95436 25664.
 - **Phone layout:** product and audience rows swipe sideways on phones and form grids on laptops; no page scrolls horizontally at either viewport.
 - **Motion:** hero animations off under `prefers-reduced-motion`, on by default.
 - **Accessibility (axe-core, WCAG 2.0/2.1/2.2 A+AA + best practice):** 10 pages × 2 viewports, form error state, open mobile menu — 0 violations.

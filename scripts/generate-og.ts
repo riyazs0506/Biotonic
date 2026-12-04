@@ -24,7 +24,7 @@ async function main() {
   </style></head><body><div class="wrap">
     <img src="data:image/png;base64,${logo}" alt="">
     <div class="rule"></div>
-    <p>Chemistry you can trust, at first glance.</p>
+    <p>Genuine chemicals. Expert advice.</p>
   </div></body></html>`;
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });

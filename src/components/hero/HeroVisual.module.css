@@ -74,3 +74,19 @@
     transform: scaleX(1);
   }
 }
+
+/* Phones: the three markets as one row; each label wraps onto two lines. */
+@media (max-width: 479px) {
+  .markets {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .chip {
+    min-height: 48px;
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-md);
+    font-size: 0.8125rem;
+    line-height: 1.2;
+  }
+}

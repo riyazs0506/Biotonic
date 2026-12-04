@@ -71,9 +71,14 @@ and published in release builds:
 
 - Founder **Keerthi Vasan**: biography, career timeline, education, awards, "industrial expert &
   deal maker" positioning and personal brand statement (marked _draft_ in the deck).
-- Founded **2024**, on the 20+ year legacy of **TMR and Co** (Tiruppur); principal partners
+- Founded **2024**, on the 20+ year legacy of **Sri TMR and Co**; principal partners
   **Zydex, Pidilite and India Glycols**.
-- Three markets (textile, construction, industrial chemicals); region (Tiruppur, Erode and
+- Founder's degree shown as **B.E.**; business phone and WhatsApp **+91 95436 25664**
+  (client-supplied, December 2026; WhatsApp assumed to be the same number).
+- Wording the client asked to remove everywhere: "Chemistry you can trust" (headline, footer,
+  share image — now "Genuine Chemicals. Expert Advice.") and "trusted channel partner".
+- Three markets, named **Textile Chemicals, Construction Chemicals and Industrial Chemicals**;
+  product categories add **Road Technology** (demo products only until the real catalogue); region (Tiruppur, Erode and
   Coimbatore belt, then wider Tamil Nadu and South India); market figures with sources.
 - Positioning, value proposition, USPs, price positioning, audiences and "what each side gets",
   brand idea "The right chemistry. The right deal.", tone of voice.
@@ -105,7 +110,7 @@ Run `npm run content:check` for the authoritative list. Summary:
 | Founder portrait (photo shoot) and LinkedIn URL         | No                      | Monogram shown; no profile link                                   |
 | Certifications, order documentation (COA/SDS)           | No                      | Those sections hidden                                             |
 | Technical documents                                     | No                      | Resources page unpublished                                        |
-| Phone, WhatsApp, address, hours, social links           | No                      | Hidden (incl. the WhatsApp button)                                |
+| Address, hours, social links                            | No                      | Hidden                                                            |
 | Vector logo masters (SVG/EPS)                           | No                      | Current PNGs are high-resolution extractions from the PDF         |
 
 ## Ownership transfer checklist

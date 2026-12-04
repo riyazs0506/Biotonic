@@ -61,8 +61,12 @@
 }
 
 .title {
-  font-size: clamp(2.75rem, 1.6rem + 3.4vw, 4.75rem);
-  max-width: 12ch;
+  font-size: clamp(2.75rem, 1.6rem + 3.4vw, 4.5rem);
+}
+
+/* One sentence per line. */
+.line {
+  display: block;
 }
 
 .lead {

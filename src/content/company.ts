@@ -34,7 +34,7 @@ export const company = {
   brandIdea: 'The right chemistry. The right deal.',
 
   introduction:
-    'Biotonic is a B2B chemical distribution company founded in 2024 by Keerthi Vasan to spread real awareness about chemicals among the businesses that use them, and to supply products they can trust.',
+    'Biotonic is a B2B chemical distribution company founded in 2024 by Keerthi Vasan to spread real awareness about chemicals among the businesses that use them, and to supply genuine, good-quality products.',
 
   /** Positioning statement. */
   positioning:
@@ -45,13 +45,13 @@ export const company = {
 
   legacyTitle: 'A chemical partner built on a legacy',
   history: [
-    'Biotonic stands on the legacy of TMR and Co, the family chemical distribution business in Tiruppur and a trusted partner of Zydex, Pidilite and India Glycols for more than 20 years.',
-    'Founded in 2024 by Keerthi Vasan, Biotonic carries that experience forward with a clear purpose: to spread real awareness about chemicals among the businesses that use them, and to supply products they can trust.',
+    'Biotonic stands on the legacy of Sri TMR and Co, the family chemical distribution business that has worked with Zydex, Pidilite and India Glycols for more than 20 years.',
+    'Founded in 2024 by Keerthi Vasan, Biotonic carries that experience forward with a clear purpose: to spread real awareness about chemicals among the businesses that use them, and to supply genuine, good-quality products.',
   ],
 
   atAGlance: [
     { value: '2024', label: 'Founded by Keerthi Vasan' },
-    { value: '20+ yrs', label: 'Principal partnerships, through the TMR and Co legacy' },
+    { value: '20+ yrs', label: 'Principal partnerships, through the Sri TMR and Co legacy' },
     { value: '3', label: 'Markets: textile, construction and industrial chemicals' },
   ] satisfies Stat[],
 
@@ -59,7 +59,7 @@ export const company = {
   principals: ['Zydex Industries', 'Pidilite Industries', 'India Glycols'],
 
   mission:
-    'To spread real awareness about chemicals among the businesses that use them, and to supply products they can trust.',
+    'To spread real awareness about chemicals among the businesses that use them, and to supply genuine, good-quality products.',
   vision:
     'To be the region’s knowledge-led chemical partner — the first call for buyers, dealers and principals.',
 

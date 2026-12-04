@@ -6,6 +6,19 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["run", "start:local"],
       "port": 8787
+    },
+    {
+      "name": "biotonic-review",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "PORT=8790",
+        "NODE_ENV=development",
+        "MAIL_TRANSPORT=capture",
+        "SITE_URL=http://localhost:8790",
+        "node",
+        "dist/server/index.js"
+      ],
+      "port": 8790
     }
   ]
 }

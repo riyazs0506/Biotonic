@@ -55,13 +55,13 @@ const staticPages: Record<string, StaticEntry> = {
   [paths.about]: {
     title: `About ${BRAND} | A Chemical Partner Built on a Legacy`,
     description:
-      'Founded in 2024 by Keerthi Vasan on the 20+ year legacy of TMR and Co, Biotonic brings genuine chemical brands and expert know-how together.',
+      'Founded in 2024 by Keerthi Vasan on the 20+ year legacy of Sri TMR and Co, Biotonic brings genuine chemical brands and expert know-how together.',
     label: 'About',
   },
   [paths.leadership]: {
     title: `Keerthi Vasan, Founder of ${BRAND} | Leadership`,
     description:
-      'Keerthi Vasan rose from the godown floor of TMR and Co to found Biotonic: the industrial expert and deal maker behind a knowledge-led chemical partner.',
+      'Keerthi Vasan rose from the godown floor of Sri TMR and Co to found Biotonic: the industrial expert and deal maker behind a knowledge-led chemical partner.',
     label: 'Leadership',
   },
   [paths.quality]: {

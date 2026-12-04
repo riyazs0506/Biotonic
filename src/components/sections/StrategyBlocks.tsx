@@ -20,7 +20,7 @@ export function StatGrid({ stats, tone = 'light' }: { stats: Stat[]; tone?: 'lig
 }
 
 /** The principal brands Biotonic works with — set as type, never as third-party logos. */
-export function PrincipalStrip({ label = 'Trusted channel partner of' }: { label?: string }) {
+export function PrincipalStrip({ label = 'Principal brands' }: { label?: string }) {
   return (
     <div className={styles.principals}>
       <p className={styles.principalsLabel}>{label}</p>

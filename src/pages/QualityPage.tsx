@@ -65,7 +65,7 @@ export function QualityPage() {
             <div className={styles.prose}>
               <p>
                 Genuine, traceable products from principals we have worked with for more than 20
-                years, through the TMR and Co legacy.
+                years, through the Sri TMR and Co legacy.
               </p>
               <PrincipalStrip label="Principal brands" />
             </div>

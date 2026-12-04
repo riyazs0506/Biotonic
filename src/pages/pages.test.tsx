@@ -28,7 +28,7 @@ function renderAt(path: string) {
 
 describe('routing', () => {
   it.each([
-    ['/', /Chemistry You Can/],
+    ['/', /Genuine Chemicals/],
     ['/products', /Chemical products/],
     ['/about', /A chemical partner built on a legacy/],
     ['/leadership', /From the godown floor/],
@@ -71,7 +71,7 @@ describe('routing', () => {
 
   it('hero CTAs point to the quote form and the catalogue', () => {
     renderAt('/');
-    const hero = screen.getByRole('region', { name: /Chemistry You Can/ });
+    const hero = screen.getByRole('region', { name: /Genuine Chemicals/ });
     expect(within(hero).getByRole('link', { name: 'Request a quote' })).toHaveAttribute(
       'href',
       '/request-a-quote',
@@ -87,8 +87,8 @@ describe('routing', () => {
     const user = userEvent.setup();
     renderAt('/');
     const chips = screen.getByRole('group', { name: /chemistry of a market/ });
-    const textile = within(chips).getByRole('button', { name: 'Textile' });
-    const construction = within(chips).getByRole('button', { name: 'Construction' });
+    const textile = within(chips).getByRole('button', { name: 'Textile Chemicals' });
+    const construction = within(chips).getByRole('button', { name: 'Construction Chemicals' });
     expect(textile).toHaveAttribute('aria-pressed', 'true');
     expect(screen.getByText('Acetic acid')).toBeInTheDocument();
 
@@ -97,6 +97,26 @@ describe('routing', () => {
     expect(textile).toHaveAttribute('aria-pressed', 'false');
     expect(screen.getByText('Methyltrimethoxysilane')).toBeInTheDocument();
     expect(screen.getByText('136.22 g/mol')).toBeInTheDocument();
+  });
+
+  it('uses the confirmed wording and contact number across the site', () => {
+    renderAt('/');
+    const text = document.body.textContent ?? '';
+    expect(text).not.toMatch(/can trust|trusted channel|Automobile/i);
+    expect(text).not.toMatch(/Glycols & Industrial/);
+    expect(screen.getAllByText(/95436 25664/).length).toBeGreaterThan(0);
+    const whatsapp = screen.getAllByRole('link', { name: /WhatsApp/ })[0];
+    expect(whatsapp).toHaveAttribute(
+      'href',
+      expect.stringMatching(/^https:\/\/wa\.me\/919543625664/),
+    );
+  });
+
+  it('names the family business Sri TMR and Co, and the degree B.E.', async () => {
+    renderAt('/leadership');
+    expect((await screen.findAllByText(/Sri TMR and Co/)).length).toBeGreaterThan(0);
+    expect(screen.queryByText(/(?<!Sri )TMR and Co/)).not.toBeInTheDocument();
+    expect(screen.getAllByText('B.E.').length).toBeGreaterThan(0);
   });
 
   it('draft builds show demo content and never placeholder markers', () => {

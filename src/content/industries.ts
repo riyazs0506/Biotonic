@@ -21,7 +21,7 @@ export interface Industry {
 export const industries: Industry[] = [
   {
     slug: 'textile',
-    name: 'Textile processing',
+    name: 'Textile Chemicals',
     buyers: 'Dyeing, printing and processing units · garment exporters',
     buyerPhrase: 'a textile processing unit',
     needs: ['dyeing & printing chemicals', 'processing & finishing chemicals'],
@@ -31,7 +31,7 @@ export const industries: Industry[] = [
   },
   {
     slug: 'construction',
-    name: 'Construction',
+    name: 'Construction Chemicals',
     buyers: 'Contractors · applicators · builders',
     buyerPhrase: 'construction projects',
     needs: ['construction chemicals'],
@@ -41,12 +41,12 @@ export const industries: Industry[] = [
   },
   {
     slug: 'industrial',
-    name: 'Industrial chemicals',
-    buyers: 'Manufacturers using glycols and performance chemicals',
+    name: 'Industrial Chemicals',
+    buyers: 'Manufacturers · rubber processors · construction and road projects',
     buyerPhrase: 'manufacturing',
     needs: ['glycols', 'performance chemicals'],
     summary:
-      'Glycols and performance chemicals as genuine, traceable principal products, from stock you can plan production around.',
+      'Glycols and performance chemicals for manufacturing, rubber and construction uses — genuine, traceable principal products, from stock you can plan production around.',
     productSlugs: ['monoethylene-glycol', 'diethylene-glycol'],
   },
 ];

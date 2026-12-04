@@ -17,7 +17,10 @@ export function Hero() {
             B2B chemical distribution <span aria-hidden="true">·</span> Tiruppur
           </p>
           <h1 id="hero-title" className={`display ${styles.title}`}>
-            Chemistry You Can <em>Trust.</em>
+            <span className={styles.line}>Genuine Chemicals.</span>{' '}
+            <span className={styles.line}>
+              Expert <em>Advice.</em>
+            </span>
           </h1>
           <p className={styles.lead}>
             Genuine textile, construction and industrial chemicals from Zydex, Pidilite and India

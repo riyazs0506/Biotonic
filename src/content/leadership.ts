@@ -75,9 +75,9 @@ export const founder: LeaderProfile = {
     'He started at the bottom of his own family business and learned every job on the way up. That is why principals trust his word and buyers trust his advice.',
 
   biography: [
-    'Keerthi Vasan founded Biotonic in 2024 to spread real awareness about chemicals among the businesses that use them, and to supply products they can trust.',
+    'Keerthi Vasan founded Biotonic in 2024 to spread real awareness about chemicals among the businesses that use them, and to supply genuine, good-quality products.',
 
-    'An automobile engineering graduate of Kumaraguru College of Technology, Coimbatore, he joined TMR and Co — his family’s chemical distribution business in Tiruppur — in 2017 as godown staff. He worked his way up through marketing to Head of Operations in 2020, and from 2021 took full charge of sales, marketing, collections, stock and supply.',
+    'A B.E. graduate of Kumaraguru College of Technology, Coimbatore, he joined Sri TMR and Co — his family’s chemical distribution business — in 2017 as godown staff. He worked his way up through marketing to Head of Operations in 2020, and from 2021 took full charge of sales, marketing, collections, stock and supply.',
 
     'Today he is the face and voice of Biotonic: the industrial expert who explains the chemistry, and the deal maker who brings principals, distributors and buyers to the table.',
   ],
@@ -94,7 +94,7 @@ export const founder: LeaderProfile = {
 
     {
       period: 'Degree',
-      title: 'BE Automobile Engineering',
+      title: 'B.E.',
       detail: 'Kumaraguru College of Technology, Coimbatore',
     },
 
@@ -106,14 +106,14 @@ export const founder: LeaderProfile = {
 
     {
       period: '2017',
-      title: 'Joins TMR and Co',
+      title: 'Joins Sri TMR and Co',
       detail: 'As godown staff, then marketing assistant, executive and manager',
     },
 
     {
       period: '2020',
       title: 'Head of Operations',
-      detail: 'TMR and Co, Tiruppur',
+      detail: 'Sri TMR and Co',
     },
 
     {
@@ -136,7 +136,7 @@ export const founder: LeaderProfile = {
       body: 'Knows chemicals from the godown floor to the boardroom: products, applications, supply chains and markets.',
 
       proof: [
-        'Hands-on in every role at TMR and Co',
+        'Hands-on in every role at Sri TMR and Co',
         'Engineering graduate',
         'Champion of chemical awareness',
       ],
@@ -173,13 +173,13 @@ export const founder: LeaderProfile = {
 
     {
       title: '20+ years',
-      from: 'Trusted channel partner to Zydex, Pidilite and India Glycols',
+      from: 'Working with Zydex, Pidilite and India Glycols',
     },
   ],
 
   education: {
     school: 'Bharathi Vidya Bhavan, Erode',
-    degree: 'BE Automobile Engineering',
+    degree: 'B.E.',
     college: 'Kumaraguru College of Technology',
   },
 
