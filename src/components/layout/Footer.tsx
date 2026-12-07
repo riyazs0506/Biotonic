@@ -21,7 +21,7 @@ export function Footer() {
               <Logo variant="reversed" height={26} alt="" />
             </Link>
             <p className={`display ${styles.tagline}`}>
-              Genuine chemicals. <em>Expert advice.</em>
+              Compliance-certified and sustainable products with <em>expert advice.</em>
             </p>
             <p className={styles.region}>Serving Tiruppur · Erode · Coimbatore</p>
             <address className={styles.contact}>

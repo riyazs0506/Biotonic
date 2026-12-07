@@ -60,7 +60,7 @@
 }
 
 .tagline {
-  max-width: 18ch;
+  max-width: 24ch;
   color: var(--text-inverse);
   font-size: var(--fs-xl);
 }

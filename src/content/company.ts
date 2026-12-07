@@ -34,19 +34,19 @@ export const company = {
   brandIdea: 'The right chemistry. The right deal.',
 
   introduction:
-    'Biotonic is a B2B chemical distribution company founded in 2024 by Keerthi Vasan to spread real awareness about chemicals among the businesses that use them, and to supply genuine, good-quality products.',
+    'Biotonic is a B2B chemical distribution company founded in 2024 by Keerthi Vasan to spread real awareness about chemicals among the businesses that use them, and to supply compliance-certified, sustainable products.',
 
   /** Positioning statement. */
   positioning:
-    'For businesses that build, dye and make, Biotonic is the chemical partner that brings genuine brands and expert know-how together, backed by 20+ years with India’s leading principals and led by a founder who learned the trade from the godown floor up.',
+    'For businesses that build, dye and make, Biotonic is the chemical partner that brings compliance-certified, sustainable products and expert know-how together, backed by 20+ years with India’s leading principals and led by a founder who learned the trade from the godown floor up.',
 
   valueProposition:
     'The right chemical, the right brand and the right advice, delivered on time, with a decision-maker who picks up the phone.',
 
   legacyTitle: 'A chemical partner built on a legacy',
   history: [
-    'Biotonic stands on the legacy of Sri TMR and Co, the family chemical distribution business that has worked with Zydex, Pidilite and India Glycols for more than 20 years.',
-    'Founded in 2024 by Keerthi Vasan, Biotonic carries that experience forward with a clear purpose: to spread real awareness about chemicals among the businesses that use them, and to supply genuine, good-quality products.',
+    'Biotonic stands on the legacy of Sri TMR and Co, the family chemical distribution business that has worked with India’s leading chemical principals for more than 20 years.',
+    'Founded in 2024 by Keerthi Vasan, Biotonic carries that experience forward with a clear purpose: to spread real awareness about chemicals among the businesses that use them, and to supply compliance-certified, sustainable products.',
   ],
 
   atAGlance: [
@@ -55,11 +55,11 @@ export const company = {
     { value: '3', label: 'Markets: textile, construction and industrial chemicals' },
   ] satisfies Stat[],
 
-  /** Principal brands Biotonic works with (text only — no third-party logos). */
-  principals: ['Zydex Industries', 'Pidilite Industries', 'India Glycols'],
+  /** What every product carries: the promise shown beside the company story. */
+  promise: ['Compliance certified', 'Sustainable', 'Expert advice'],
 
   mission:
-    'To spread real awareness about chemicals among the businesses that use them, and to supply genuine, good-quality products.',
+    'To spread real awareness about chemicals among the businesses that use them, and to supply compliance-certified, sustainable products.',
   vision:
     'To be the region’s knowledge-led chemical partner — the first call for buyers, dealers and principals.',
 
@@ -71,7 +71,7 @@ export const company = {
     },
     {
       title: 'Dependable',
-      body: 'Genuine, traceable products, with stock, dispatch and collections systems proven over 20+ years.',
+      body: 'Compliance-certified, sustainable products, with stock, dispatch and collections systems proven over 20+ years.',
     },
     {
       title: 'Decisive',
@@ -82,8 +82,8 @@ export const company = {
   /** Unique selling proposition. */
   usps: [
     {
-      title: 'Genuine brands',
-      body: 'Long-standing partnerships with Zydex, Pidilite and India Glycols. Genuine, traceable products.',
+      title: 'Certified and sustainable',
+      body: 'Compliance-certified, sustainable products, through long-standing partnerships with India’s leading principal brands.',
     },
     {
       title: 'Knowledge first',
@@ -101,7 +101,7 @@ export const company = {
 
   pricePositioning: {
     title: 'Value, not cheapest',
-    body: 'Competitive on genuine brands, justified by advice, reliability and service — never a race to the bottom.',
+    body: 'Competitive on certified, sustainable products, justified by advice, reliability and service — never a race to the bottom.',
   } satisfies TitledText,
 
   audiences: [
@@ -112,7 +112,7 @@ export const company = {
       description:
         'Textile dyeing, printing and processing units; garment exporters; construction contractors, applicators and builders; manufacturers using glycols and performance chemicals.',
       gets: [
-        'Genuine products from Zydex, Pidilite and India Glycols',
+        'Compliance-certified, sustainable products',
         'Application advice before and after the sale',
         'Reliable stock and delivery, proven over 20+ years',
       ],
@@ -122,7 +122,7 @@ export const company = {
       priority: 'Secondary',
       name: 'Distributors & dealers',
       description:
-        'Sub-dealers and retailers who want genuine principal brands, product training and dependable supply to grow their own business.',
+        'Sub-dealers and retailers who want compliance-certified principal brands, product training and dependable supply to grow their own business.',
       gets: [
         'Access to leading principal brands',
         'Product training and sales support',
@@ -136,7 +136,7 @@ export const company = {
       description:
         'Chemical manufacturers looking for a high-performing, well-connected channel partner in South India.',
       gets: [
-        'Award-winning sell-through for Zydex and Pidilite',
+        'Award-winning sell-through for leading principal brands',
         'Reach across textile, construction and industry',
         'Ground-level market intelligence',
       ],

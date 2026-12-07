@@ -19,14 +19,14 @@ export function StatGrid({ stats, tone = 'light' }: { stats: Stat[]; tone?: 'lig
   );
 }
 
-/** The principal brands Biotonic works with — set as type, never as third-party logos. */
-export function PrincipalStrip({ label = 'Principal brands' }: { label?: string }) {
+/** What every Biotonic product carries: compliance certified, sustainable, with expert advice. */
+export function PromiseStrip({ label = 'Our promise' }: { label?: string }) {
   return (
-    <div className={styles.principals}>
-      <p className={styles.principalsLabel}>{label}</p>
-      <ul className={styles.principalList}>
-        {company.principals.map((name) => (
-          <li key={name}>{name}</li>
+    <div className={styles.promise}>
+      <p className={styles.promiseLabel}>{label}</p>
+      <ul className={styles.promiseList}>
+        {company.promise.map((item) => (
+          <li key={item}>{item}</li>
         ))}
       </ul>
     </div>

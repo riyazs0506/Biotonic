@@ -25,7 +25,7 @@ export const productSchema = z.object({
   slug,
   name: z.string().min(2).max(90),
   category: slug,
-  /** Principal brand / manufacturer, e.g. "Pidilite Industries". Optional. */
+  /** Principal brand / manufacturer name. Optional; shown only when set. */
   principal: z.string().min(2).max(60).optional(),
   summary: z.string().min(10).max(220),
   /** Optional product photo under /public (e.g. "/images/products/meg.webp"), shown in listings. */

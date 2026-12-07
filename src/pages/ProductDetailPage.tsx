@@ -67,7 +67,7 @@ export function ProductDetailPage() {
                   <h2 className={styles.panelTitle}>Principal brand</h2>
                   <p className={styles.principal}>{product.principal}</p>
                   <p className={styles.muted}>
-                    Genuine, traceable product supplied through Biotonic’s principal partnership.
+                    Compliance-certified product supplied through Biotonic’s principal partnership.
                   </p>
                 </div>
               )}

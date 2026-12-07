@@ -46,7 +46,7 @@ export const industries: Industry[] = [
     buyerPhrase: 'manufacturing',
     needs: ['glycols', 'performance chemicals'],
     summary:
-      'Glycols and performance chemicals for manufacturing, rubber and construction uses — genuine, traceable principal products, from stock you can plan production around.',
+      'Glycols and performance chemicals for manufacturing, rubber and construction uses — compliance-certified, sustainable products, from stock you can plan production around.',
     productSlugs: ['monoethylene-glycol', 'diethylene-glycol'],
   },
 ];

@@ -1,7 +1,7 @@
 import { expect, hydrated, test } from './fixtures';
 
 const pages = [
-  { path: '/', h1: /Genuine Chemicals\. Expert Advice\./ },
+  { path: '/', h1: /Compliance-certified and sustainable products with expert advice\./ },
   { path: '/products', h1: /Chemical products/ },
   { path: '/products/waterproofing-coating', h1: /Waterproofing Coating/ },
   { path: '/about', h1: /A chemical partner built on a legacy/ },
@@ -94,7 +94,7 @@ test.describe('navigation', () => {
     await page.goto('/');
     await hydrated(page);
     await page
-      .getByRole('region', { name: /Genuine Chemicals/ })
+      .getByRole('region', { name: /Compliance-certified/ })
       .getByRole('link', { name: 'Explore products' })
       .click();
     await expect(page).toHaveURL('/products');
@@ -264,7 +264,7 @@ test.describe('hero molecule viewer', () => {
   const caption = (page: import('@playwright/test').Page) =>
     page.getByText('Chemistry at work').locator('..');
   const viewer = (page: import('@playwright/test').Page) =>
-    page.getByRole('region', { name: /Genuine Chemicals/ }).locator('figure');
+    page.getByRole('region', { name: /Compliance-certified/ }).locator('figure');
 
   /** A fingerprint of what the molecule canvas currently shows (0 = blank). */
   const pixels = (page: import('@playwright/test').Page) =>

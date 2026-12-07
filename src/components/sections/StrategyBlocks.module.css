@@ -48,15 +48,15 @@
   color: var(--text-inverse-muted);
 }
 
-/* ---------- Principal brands ---------- */
-.principals {
+/* ---------- Promise strip ---------- */
+.promise {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: var(--space-3) var(--space-6);
 }
 
-.principalsLabel {
+.promiseLabel {
   color: var(--text-muted);
   font-size: var(--fs-xs);
   font-weight: var(--fw-semibold);
@@ -64,21 +64,21 @@
   text-transform: uppercase;
 }
 
-.principalList {
+.promiseList {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2) var(--space-6);
   list-style: none;
 }
 
-.principalList li {
+.promiseList li {
   color: var(--text-strong);
   font-family: var(--font-display);
   font-size: var(--fs-lg);
   font-weight: var(--fw-medium);
 }
 
-.principalList li + li::before {
+.promiseList li + li::before {
   content: '';
   display: inline-block;
   width: 6px;
@@ -424,15 +424,15 @@
     font-size: 2.25rem;
   }
 
-  .principalList li {
+  .promiseList li {
     font-size: var(--fs-md);
   }
 
-  .principalList li + li::before {
+  .promiseList li + li::before {
     margin-right: var(--space-4);
   }
 
-  .principalList {
+  .promiseList {
     gap: var(--space-1) var(--space-4);
   }
 

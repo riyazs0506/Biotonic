@@ -52,7 +52,9 @@ Edit `src/content/catalogue/categories.json` and `products.json` (empty until th
 - **Pre-filled quote links** (`/request-a-quote?product=…&market=…`) use each market's
   `productSlugs`, `needs` and `buyerPhrase` to write the requirement, e.g. "I'm buying for a
   textile processing unit and need …".
-- **Principal brand:** set `"principal": "Pidilite Industries"` to show the brand badge.
+- **Principal brand:** optional. Set `"principal": "<brand name>"` to show a brand badge on the
+  product. The client asked (December 2026) for no principal brands to be named, so leave it unset
+  unless they change that.
 - **Product photo (optional):** add `"image": { "src": "/images/products/<file>.webp", "alt": "…" }`
   and put the file in `public/images/products/` (reserved for product listings).
 - When the real catalogue is entered, delete `src/content/demo/catalogue-*.json` entries (or leave them — release builds never include them).

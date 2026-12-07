@@ -4,7 +4,7 @@ import { ProductCard } from '../components/products/ProductCard';
 import {
   AudienceCards,
   AwardList,
-  PrincipalStrip,
+  PromiseStrip,
   StatGrid,
 } from '../components/sections/StrategyBlocks';
 import { ButtonLink } from '../components/ui/Button';
@@ -72,8 +72,8 @@ export function HomePage() {
         <div className={styles.glance}>
           <StatGrid stats={company.atAGlance} />
         </div>
-        <div className={styles.principalRow}>
-          <PrincipalStrip />
+        <div className={styles.promiseRow}>
+          <PromiseStrip />
         </div>
       </section>
 
@@ -83,7 +83,7 @@ export function HomePage() {
         eyebrow="Why Biotonic"
         title={
           <>
-            Genuine brands. Expert advice. A decision-maker <em>on call.</em>
+            Certified products. Expert advice. A decision-maker <em>on call.</em>
           </>
         }
         intro={company.valueProposition}
@@ -110,7 +110,7 @@ export function HomePage() {
             One partner for every side of the <em>deal.</em>
           </>
         }
-        intro="Buyers get the right chemical, dealers get genuine brands to grow with, and principals get a channel partner that sells."
+        intro="Buyers get the right chemical, dealers get certified, sustainable brands to grow with, and principals get a channel partner that sells."
       >
         <AudienceCards />
       </Section>

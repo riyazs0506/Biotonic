@@ -88,9 +88,9 @@ export function IndustriesPage() {
                 Buyers, dealers and principals
               </h2>
               <p className={styles.prose}>
-                Biotonic works with every side of the deal. Dealers get genuine principal brands,
-                training and a direct line to the founder; principals get a channel partner with
-                proven sell-through across the region.
+                Biotonic works with every side of the deal. Dealers get compliance-certified
+                principal brands, training and a direct line to the founder; principals get a
+                channel partner with proven sell-through across the region.
               </p>
             </div>
             <div className={styles.cardsSpaced}>

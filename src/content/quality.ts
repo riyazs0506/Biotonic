@@ -23,7 +23,7 @@ export interface QualityContent {
 
 export const quality: QualityContent = {
   overview:
-    'Genuine, traceable products from India’s leading principals — and the knowledge to use them well, before and after the sale.',
+    'Compliance-certified, sustainable products from India’s leading principals — and the knowledge to use them well, before and after the sale.',
   process: [
     {
       title: 'Understand the application',
@@ -34,8 +34,8 @@ export const quality: QualityContent = {
       body: 'Selection, dosage and application are explained before we quote, so you buy the right product once.',
     },
     {
-      title: 'Supply genuine brands',
-      body: 'Traceable products from Zydex, Pidilite and India Glycols, from stock proven over 20+ years.',
+      title: 'Supply certified products',
+      body: 'Compliance-certified, sustainable products from leading principal brands, from stock proven over 20+ years.',
     },
     {
       title: 'Support after the sale',

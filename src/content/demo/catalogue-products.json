@@ -3,7 +3,6 @@
     "slug": "pigment-printing-emulsion",
     "name": "Pigment Printing Emulsion",
     "category": "textile-chemicals",
-    "principal": "Pidilite Industries",
     "summary": "Pigment emulsion for bright, durable prints on cotton and blended knitwear.",
     "description": [
       "A ready-to-use pigment emulsion for textile printing, giving even colour and good fastness when used with the right binder and curing conditions.",
@@ -62,7 +61,6 @@
     "slug": "waterproofing-coating",
     "name": "Waterproofing Coating",
     "category": "construction-chemicals",
-    "principal": "Zydex Industries",
     "summary": "Waterproofing coating for roofs, terraces and wet areas.",
     "description": [
       "A waterproofing coating for roofs, terraces, bathrooms and other wet areas.",
@@ -121,11 +119,10 @@
     "slug": "monoethylene-glycol",
     "name": "Monoethylene Glycol (MEG)",
     "category": "industrial-chemicals",
-    "principal": "India Glycols",
     "summary": "Monoethylene glycol for polyester, coolants and industrial processes.",
     "description": [
       "Monoethylene glycol is a clear, colourless glycol used as a raw material and process chemical across industry.",
-      "Supplied as genuine principal product from stock you can plan production around."
+      "Compliance-certified product, supplied from stock you can plan production around."
     ],
     "applications": ["Polyester and fibre", "Coolants and antifreeze", "Industrial processes"],
     "specifications": [
@@ -151,11 +148,10 @@
     "slug": "diethylene-glycol",
     "name": "Diethylene Glycol (DEG)",
     "category": "industrial-chemicals",
-    "principal": "India Glycols",
     "summary": "Diethylene glycol for resins, plasticisers and industrial applications.",
     "description": [
       "Diethylene glycol is used as a raw material for resins and plasticisers and as a humectant and solvent in industry.",
-      "Supplied as genuine principal product with dependable stock."
+      "Compliance-certified product, supplied from dependable stock."
     ],
     "applications": ["Resins", "Plasticisers", "Industrial solvents"],
     "specifications": [

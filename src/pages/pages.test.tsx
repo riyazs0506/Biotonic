@@ -28,7 +28,7 @@ function renderAt(path: string) {
 
 describe('routing', () => {
   it.each([
-    ['/', /Genuine Chemicals/],
+    ['/', /Compliance-certified/],
     ['/products', /Chemical products/],
     ['/about', /A chemical partner built on a legacy/],
     ['/leadership', /From the godown floor/],
@@ -71,7 +71,7 @@ describe('routing', () => {
 
   it('hero CTAs point to the quote form and the catalogue', () => {
     renderAt('/');
-    const hero = screen.getByRole('region', { name: /Genuine Chemicals/ });
+    const hero = screen.getByRole('region', { name: /Compliance-certified/ });
     expect(within(hero).getByRole('link', { name: 'Request a quote' })).toHaveAttribute(
       'href',
       '/request-a-quote',
@@ -111,6 +111,16 @@ describe('routing', () => {
       expect.stringMatching(/^https:\/\/wa\.me\/919543625664/),
     );
   });
+
+  it.each(['/', '/about', '/leadership', '/quality', '/industries', '/products'])(
+    'names no principal brands and drops "genuine" on %s',
+    async (path) => {
+      renderAt(path);
+      await screen.findByRole('heading', { level: 1 });
+      const text = document.body.textContent ?? '';
+      expect(text).not.toMatch(/Zydex|Pidilite|India Glycols|\bIGL\b|genuine/i);
+    },
+  );
 
   it('names the family business Sri TMR and Co, and the degree B.E.', async () => {
     renderAt('/leadership');
@@ -236,10 +246,10 @@ describe('header navigation', () => {
       expect(screen.getByLabelText(/Product of interest/)).toHaveValue('Monoethylene Glycol (MEG)');
     });
 
-    it('presents the founder and the principal brands on the homepage', () => {
+    it('presents the founder and the promise on the homepage', () => {
       renderAt('/');
       expect(screen.getByRole('heading', { name: 'Keerthi Vasan' })).toBeInTheDocument();
-      expect(screen.getAllByText('Pidilite Industries').length).toBeGreaterThan(0);
+      expect(screen.getAllByText('Compliance certified').length).toBeGreaterThan(0);
     });
   });
 });

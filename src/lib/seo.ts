@@ -43,19 +43,19 @@ const staticPages: Record<string, StaticEntry> = {
   [paths.home]: {
     title: `${BRAND} | Chemical Distributor in Tiruppur, Tamil Nadu`,
     description:
-      'Genuine Zydex, Pidilite and India Glycols products with expert advice for textile, construction and industrial businesses across Tiruppur, Erode and Coimbatore.',
+      'Compliance-certified, sustainable chemical products with expert advice for textile, construction and industrial businesses across Tiruppur, Erode and Coimbatore.',
     label: 'Home',
   },
   [paths.products]: {
     title: `Chemical Product Catalogue | ${BRAND}`,
     description:
-      'Textile, construction and industrial chemicals from genuine principal brands. Browse by category, view specifications and request a quote from Biotonic.',
+      'Compliance-certified textile, construction and industrial chemicals. Browse by category, view specifications and request a quote from Biotonic.',
     label: 'Products',
   },
   [paths.about]: {
     title: `About ${BRAND} | A Chemical Partner Built on a Legacy`,
     description:
-      'Founded in 2024 by Keerthi Vasan on the 20+ year legacy of Sri TMR and Co, Biotonic brings genuine chemical brands and expert know-how together.',
+      'Founded in 2024 by Keerthi Vasan on the 20+ year legacy of Sri TMR and Co, Biotonic brings compliance-certified, sustainable products and expert know-how together.',
     label: 'About',
   },
   [paths.leadership]: {
@@ -67,7 +67,7 @@ const staticPages: Record<string, StaticEntry> = {
   [paths.quality]: {
     title: `Quality & Applications | ${BRAND}`,
     description:
-      'Genuine, traceable chemical products from India’s leading principals, with selection, dosage and application advice before and after the sale.',
+      'Compliance-certified, sustainable chemical products from India’s leading principals, with selection, dosage and application advice before and after the sale.',
     label: 'Quality',
   },
   [paths.industries]: {

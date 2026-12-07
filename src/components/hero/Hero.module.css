@@ -60,11 +60,12 @@
   text-transform: uppercase;
 }
 
+/* Sized so each of the three headline lines fits its column without wrapping. */
 .title {
-  font-size: clamp(2.75rem, 1.6rem + 3.4vw, 4.5rem);
+  font-size: clamp(2.5rem, 5.3vw - 0.25rem, 4rem);
 }
 
-/* One sentence per line. */
+/* One phrase per line. */
 .line {
   display: block;
 }
@@ -120,7 +121,7 @@
 
 @media (max-width: 639px) {
   .title {
-    font-size: 2.625rem;
+    font-size: clamp(1.75rem, 9.6vw - 0.125rem, 2.625rem);
   }
 
   .copy {

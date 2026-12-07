@@ -6,7 +6,7 @@ import {
   AwardList,
   FounderTimeline,
   JourneySteps,
-  PrincipalStrip,
+  PromiseStrip,
   StatGrid,
 } from '../components/sections/StrategyBlocks';
 import { Container } from '../components/ui/Layout';
@@ -248,7 +248,7 @@ export function AboutPage() {
                 <p key={paragraph}>{paragraph}</p>
               ))}
 
-              <PrincipalStrip />
+              <PromiseStrip />
             </div>
           </section>
 

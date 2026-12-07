@@ -195,7 +195,7 @@
   object-fit: cover;
 }
 
-.principalRow {
+.promiseRow {
   margin-top: var(--space-7);
   padding-top: var(--space-6);
   border-top: 1px solid var(--line);
@@ -385,7 +385,7 @@
     margin-top: var(--space-6);
   }
 
-  .principalRow {
+  .promiseRow {
     margin-top: var(--space-5);
     padding-top: var(--space-5);
   }

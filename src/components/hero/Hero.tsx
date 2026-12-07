@@ -17,14 +17,15 @@ export function Hero() {
             B2B chemical distribution <span aria-hidden="true">·</span> Tiruppur
           </p>
           <h1 id="hero-title" className={`display ${styles.title}`}>
-            <span className={styles.line}>Genuine Chemicals.</span>{' '}
+            <span className={styles.line}>Compliance-certified</span>{' '}
+            <span className={styles.line}>and sustainable products</span>{' '}
             <span className={styles.line}>
-              Expert <em>Advice.</em>
+              with expert <em>advice.</em>
             </span>
           </h1>
           <p className={styles.lead}>
-            Genuine textile, construction and industrial chemicals from Zydex, Pidilite and India
-            Glycols — with the advice to use them right.
+            Textile, construction and industrial chemicals from India’s leading principal brands —
+            with the advice to use them right.
           </p>
           <div className={styles.actions}>
             <ButtonLink to={paths.quote} icon="arrowRight">
@@ -41,8 +42,8 @@ export function Hero() {
               <dd>On a 20+ year legacy</dd>
             </div>
             <div>
-              <dt>Principal brands</dt>
-              <dd>Zydex · Pidilite · India Glycols</dd>
+              <dt>Every product</dt>
+              <dd>Certified · Sustainable</dd>
             </div>
             <div>
               <dt>Serving</dt>

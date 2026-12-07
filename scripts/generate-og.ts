@@ -19,12 +19,12 @@ async function main() {
       font-family: Georgia, serif;}
     .wrap{display:grid;gap:44px;justify-items:center}
     img{width:820px}
-    p{margin:0;color:#0E1016;font-size:40px;font-style:italic;letter-spacing:.01em}
+    p{margin:0;max-width:900px;color:#0E1016;font-size:40px;font-style:italic;letter-spacing:.01em;line-height:1.3;text-align:center}
     .rule{width:120px;height:2px;background:#109255}
   </style></head><body><div class="wrap">
     <img src="data:image/png;base64,${logo}" alt="">
     <div class="rule"></div>
-    <p>Genuine chemicals. Expert advice.</p>
+    <p>Compliance-certified and sustainable products with expert advice.</p>
   </div></body></html>`;
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });

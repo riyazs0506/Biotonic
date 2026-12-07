@@ -75,7 +75,7 @@ export const founder: LeaderProfile = {
     'He started at the bottom of his own family business and learned every job on the way up. That is why principals trust his word and buyers trust his advice.',
 
   biography: [
-    'Keerthi Vasan founded Biotonic in 2024 to spread real awareness about chemicals among the businesses that use them, and to supply genuine, good-quality products.',
+    'Keerthi Vasan founded Biotonic in 2024 to spread real awareness about chemicals among the businesses that use them, and to supply compliance-certified, sustainable products.',
 
     'A B.E. graduate of Kumaraguru College of Technology, Coimbatore, he joined Sri TMR and Co — his family’s chemical distribution business — in 2017 as godown staff. He worked his way up through marketing to Head of Operations in 2020, and from 2021 took full charge of sales, marketing, collections, stock and supply.',
 
@@ -148,7 +148,7 @@ export const founder: LeaderProfile = {
       body: 'Brings principals, distributors and buyers to the table and makes the numbers work for all three.',
 
       proof: [
-        'Top sales awards from Zydex and Pidilite',
+        'Top sales awards from leading principal brands',
         '20+ years of principal relationships',
         'Runs sales and collections',
       ],
@@ -158,12 +158,12 @@ export const founder: LeaderProfile = {
   awards: [
     {
       title: 'Sales No. 1 Award',
-      from: 'Zydex Industries',
+      from: 'A leading principal brand',
     },
 
     {
       title: 'Pigments Sales Award',
-      from: 'Pidilite Industries',
+      from: 'A leading principal brand',
     },
 
     {
@@ -173,7 +173,7 @@ export const founder: LeaderProfile = {
 
     {
       title: '20+ years',
-      from: 'Working with Zydex, Pidilite and India Glycols',
+      from: 'Working with India’s leading principal brands',
     },
   ],
 

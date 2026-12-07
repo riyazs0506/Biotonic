@@ -2,7 +2,7 @@ import { Link } from 'react-router';
 import { PageHeader } from '../components/layout/PageHeader';
 import { imagery } from '../content/imagery';
 import { QuoteCta } from '../components/layout/QuoteCta';
-import { PrincipalStrip } from '../components/sections/StrategyBlocks';
+import { PromiseStrip } from '../components/sections/StrategyBlocks';
 import { Container } from '../components/ui/Layout';
 import { show } from '../content/pending';
 import { quality } from '../content/quality';
@@ -28,7 +28,7 @@ export function QualityPage() {
         eyebrow="Quality & applications"
         title={
           <>
-            Knowledge first. <em>Genuine always.</em>
+            Knowledge first. <em>Certified always.</em>
           </>
         }
         lead={quality.overview}
@@ -58,16 +58,16 @@ export function QualityPage() {
             </ol>
           </section>
 
-          <section className={`${styles.block} ${styles.split}`} aria-labelledby="genuine">
-            <h2 id="genuine" className={`display ${styles.splitTitle}`}>
-              Genuine, traceable brands
+          <section className={`${styles.block} ${styles.split}`} aria-labelledby="certified">
+            <h2 id="certified" className={`display ${styles.splitTitle}`}>
+              Certified, sustainable products
             </h2>
             <div className={styles.prose}>
               <p>
-                Genuine, traceable products from principals we have worked with for more than 20
-                years, through the Sri TMR and Co legacy.
+                Compliance-certified, sustainable products from principals we have worked with for
+                more than 20 years, through the Sri TMR and Co legacy.
               </p>
-              <PrincipalStrip label="Principal brands" />
+              <PromiseStrip />
             </div>
           </section>
 

@@ -71,12 +71,17 @@ and published in release builds:
 
 - Founder **Keerthi Vasan**: biography, career timeline, education, awards, "industrial expert &
   deal maker" positioning and personal brand statement (marked _draft_ in the deck).
-- Founded **2024**, on the 20+ year legacy of **Sri TMR and Co**; principal partners
-  **Zydex, Pidilite and India Glycols**.
+- Founded **2024**, on the 20+ year legacy of **Sri TMR and Co**. At the client's request
+  (December 2026) the site names **no principal brands**: Zydex, Pidilite and India Glycols were
+  removed everywhere (copy, hero, awards, sample products) and replaced with "India's leading
+  principal brands" or "a leading principal brand". The old brand strip is now an "Our promise"
+  strip: Compliance certified · Sustainable · Expert advice.
 - Founder's degree shown as **B.E.**; business phone and WhatsApp **+91 95436 25664**
   (client-supplied, December 2026; WhatsApp assumed to be the same number).
-- Wording the client asked to remove everywhere: "Chemistry you can trust" (headline, footer,
-  share image — now "Genuine Chemicals. Expert Advice.") and "trusted channel partner".
+- Wording the client asked to remove everywhere: "Chemistry you can trust", "trusted channel
+  partner" and "genuine". The headline, footer tagline and share image now read
+  **"Compliance-certified and sustainable products with expert advice."**, and body copy says
+  "compliance-certified, sustainable products" where it said "genuine".
 - Three markets, named **Textile Chemicals, Construction Chemicals and Industrial Chemicals**;
   product categories add **Road Technology** (demo products only until the real catalogue); region (Tiruppur, Erode and
   Coimbatore belt, then wider Tamil Nadu and South India); market figures with sources.
@@ -89,8 +94,9 @@ Not published (internal strategy): SWOT, competitor analysis, KPIs, 90-day rollo
 
 1. **Founding year:** slides 3, 4 and 7 say 2024; the founder timeline (slide 17) says 2023. The
    site uses 2024 everywhere.
-2. **Principal names:** the site names Zydex, Pidilite and India Glycols in text (no logos). The
-   strategy itself plans co-branding "with their approval" — confirm principals are happy to be named.
+2. **Compliance-certified claim:** the site now says products are compliance-certified and
+   sustainable (client wording). The Quality page's certifications list is still hidden until the
+   client sends the certificates and issuing bodies that back this claim — send them before launch.
 3. **Personal brand statement** is marked _draft_ in the deck.
 4. **Customer journey** (samples, trials, site visits, stock alerts, dealer programme) comes from
    the strategy's planned touchpoints — confirm these services are offered today.

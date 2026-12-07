@@ -29,7 +29,7 @@ export interface SiteContent {
 
 export const site: SiteContent = {
   brandName: 'Biotonic',
-  tagline: 'Genuine chemicals. Expert advice.',
+  tagline: 'Compliance-certified and sustainable products with expert advice.',
   summary:
     'Biotonic is a B2B chemical distribution company serving textile, construction and industrial businesses across the Tiruppur, Erode and Coimbatore belt.',
   legalName: pending('Registered legal company name', demo.site.legalName),
